@@ -1,5 +1,5 @@
 * [설치](Installation)
-*. [WebSocketIo](WebSocketIo)
+* [WebSocketIo](WebSocketIo)
 * [사용 방법](Usage)
     * [초기 구성](Usage_Setup)
     * [Hello World 샘플](Usage_HelloWorld)
