@@ -16,7 +16,7 @@ Ntreev.AspNetCore.WebSocketIo 라이브러리는 이 문제를 해결하기 위�
 4. 채널(방) 기능 제공
 
 # 제한 사항
-1. HttpGetAttribute, HttpPostAttribute, HttpPutAttribute, HttpDeleteAttribute 특성 대신 RouteAttribute 을 사용해야 합니다.
+1. `HttpGetAttribute`, `HttpPostAttribute`, `HttpPutAttribute`, `HttpDeleteAttribute` 특성 대신 RouteAttribute 을 사용해야 합니다.
 
 # 문서
 
