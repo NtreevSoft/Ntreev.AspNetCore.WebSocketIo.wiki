@@ -19,11 +19,3 @@ Ntreev.AspNetCore.WebSocketIo 라이브러리는 이 문제를 해결하기 위�
 1. HttpGetAttribute, HttpPostAttribute, HttpPutAttribute, HttpDeleteAttribute 특성 대신 RouteAttribute 을 사용해야 합니다.
 
 # 문서
-
-1. [설치](Installation)
-2. [WebSocketIo](WebSocketIo)
-3. [사용 방법](Usage)
-  1. [초기 구성](Usage-Setup)
-  2. [Hello World 샘플](Usage-HelloWorld)
-  3. [JWT 샘플](Usage-JWT)
-  4. [Chat 샘플](Usage-Chat)
